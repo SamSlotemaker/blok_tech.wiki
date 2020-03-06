@@ -33,5 +33,4 @@
 * Rate profiles
 * Minigames
 
-
-!image[stylesheet van datingapp](https://i.imgur.com/8tZYb1n.png)
+[Imgur](https://i.imgur.com/8tZYb1n.png)
