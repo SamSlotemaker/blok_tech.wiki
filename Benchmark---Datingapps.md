@@ -32,3 +32,6 @@
 * Special likes (super like)
 * Rate profiles
 * Minigames
+
+
+!image[stylesheet van datingapp](https://imgur.com/8tZYb1n)
