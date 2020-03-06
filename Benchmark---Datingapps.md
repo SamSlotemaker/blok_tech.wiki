@@ -34,4 +34,4 @@
 * Minigames
 
 
-!image[stylesheet van datingapp](https://imgur.com/8tZYb1n)
+!image[stylesheet van datingapp](https://i.imgur.com/8tZYb1n.png)
