@@ -22,6 +22,7 @@ Het beantwoorden van 5 vragen, waarna je gematcht wordt met iemand die dezelfde 
 
 ![Imgur Image](https://i.imgur.com/2Sy677k.jpg)
 ### styleguide voor de app
-
-
 ![Imgur](https://i.imgur.com/8tZYb1n.png)
+
+## UITEINDELIJKE ONTWERP
+![Imgur](https://i.imgur.com/J69qZAx.png)
