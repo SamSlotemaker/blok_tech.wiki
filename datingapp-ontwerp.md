@@ -9,6 +9,7 @@ Het liken van personen met een soortgelijke interactie als idee 1, alleen
 dan gefocust op muzieksmaak, in plaats van uiterlijk.
 
 !image[idee 3](https://i.imgur.com/KAj876i.jpg)
+![Imgur Image](https://i.imgur.com/KAj876i.jpg)
 
 ## idee 3
 Het beantwoorden van 5 vragen, waarna je gematcht wordt met iemand die dezelfde antwoorden heeft gegeven. 
