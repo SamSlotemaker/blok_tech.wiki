@@ -2,13 +2,13 @@
 Het liken van personen, zoals tinder dit ook doet. 
 
 
-!image[alt](https://imgur.com/uk68aqD)
+
+![Imgur Image](https://i.imgur.com/uk68aqD.jpg)
 
 ## idee 2
 Het liken van personen met een soortgelijke interactie als idee 1, alleen
 dan gefocust op muzieksmaak, in plaats van uiterlijk.
 
-!image[idee 3](https://i.imgur.com/KAj876i.jpg)
 ![Imgur Image](https://i.imgur.com/KAj876i.jpg)
 
 ## idee 3
@@ -20,7 +20,7 @@ Het beantwoorden van 5 vragen, waarna je gematcht wordt met iemand die dezelfde 
 2. De gebruiker krijgt aangeklede knoppen te zien doormiddel van css
 3. De gebruiker kan een afbeelding naar links of rechts swipen om deze te kiezen. 
 
-!image[progressive enhancement](https://imgur.com/2Sy677k)
-
+![Imgur Image](https://i.imgur.com/2Sy677k.jpg)
 ### styleguide voor de app
-!image[stylesheet van datingapp](https://imgur.com/8tZYb1n)
+
+![Imgur Image)(https://i.imgur.com/8tZYb1n.jpg)
