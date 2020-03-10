@@ -33,4 +33,8 @@
 * Rate profiles
 * Minigames
 
+<<<<<<< HEAD
 
+=======
+![stylesheet](https://i.imgur.com/8tZYb1n.png)
+>>>>>>> c6d702b7b542c5751720b0068cb71f4e248a3364
