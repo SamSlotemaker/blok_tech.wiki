@@ -3,7 +3,7 @@ Het liken van personen, zoals tinder dit ook doet.
 
 
 
-![Imgur Image](https://i.imgur.com/uk68aqD.jpg=150x)
+![Imgur Image](https://i.imgur.com/uk68aqD.jpg)
 
 ## idee 2
 Het liken van personen met een soortgelijke interactie als idee 1, alleen
