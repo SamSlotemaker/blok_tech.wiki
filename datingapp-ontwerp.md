@@ -13,7 +13,7 @@ dan gefocust op muzieksmaak, in plaats van uiterlijk.
 
 ## idee 3
 Het beantwoorden van 5 vragen, waarna je gematcht wordt met iemand die dezelfde antwoorden heeft gegeven. 
-!image(https://i.imgur.com/TDdQRyO.jpg)
+!image[img](https://i.imgur.com/TDdQRyO.jpg)
 
 ### progressive enhancemant 
 1. De gebruiker kan eerst op knoppen klikken, de knoppen zijn nu standaard, zonder css.
