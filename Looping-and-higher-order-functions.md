@@ -8,6 +8,7 @@ We can create smaller functions that only take care of one piece of logic. Then,
 This technique reduces bugs and makes our code easier to read and understand.
 
 In onze server en scripts maken we constant gebruik van higher order functions in de vorm van callbacks. 
+
 van: https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
 
 
