@@ -10,6 +10,7 @@
 * **The league** - 'elite' dating app, exclusiviteit (www.theleague.com)
 * **Her**- voor de LGBTQ community (www.weareher.com)
 * **Clover**- order dates zoals je een pizza besteld. (www.clover.co)
+* **Talki** - Matchen van mensen met dezelfde interesses (https://apps.apple.com/st/app/talki/id998092644)
 
 ## User intentions: 
 * Op zoek naar een date
@@ -33,4 +34,4 @@
 * Rate profiles
 * Minigames
 
-
+[Imgur](https://i.imgur.com/GpK2dqP.png)
