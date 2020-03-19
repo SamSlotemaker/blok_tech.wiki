@@ -34,4 +34,4 @@
 * Rate profiles
 * Minigames
 
-[Imgur](https://i.imgur.com/GpK2dqP.png)
+![Imgur](https://i.imgur.com/GpK2dqP.png)
