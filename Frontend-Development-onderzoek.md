@@ -47,12 +47,13 @@ van: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 
 ## Hoisting
 
-Functies en variabelen zijn hoisted (letterlijk: "getakeld" of "omhoog gehesen") in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
+Functies en variabelen zijn hoisted in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
 
-Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt.
+Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan gedeclareerd worden nadat ze al is gebruikt.
 
 van: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 
 ## Prototyping
+Wanneer een functie wordt gemaakt in javascript, voegt javascript een prototype object toe. Je kunt deze raadplegen met FunctionNaam.prototype. Je kunt zelf properties en methods toevoegen aan prototype, omdat dit een object is. Ieder object dat vervolgens gecreerd worden doormiddel van de constructor functie, zullen deze properties en methods delen. 
 
 van: https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
