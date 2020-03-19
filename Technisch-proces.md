@@ -28,22 +28,22 @@ Ik heb hulp gevraagd aan een ouderejaars student, Loc Nguyen, en hij vertelde me
 
 ## Gebruikers matchen
 Om gebruikers te matchen, wil ik gaan checken of de antwoorden van een gebruiker allemaal gelijk zijn aan die van een andere gebruiker. Hierdoor heb ik eerst een lijst nodig van andere gebruikers. Dit heb ik gedaan door simpelweg alle gebruikers te selecteren, die niet gelijk zijn aan de huidige gebruiker. 
-`   collection.find({
+```   collection.find({
         user: {
           $ne: req.session.user
         }  
-      }).toArray(doneTwo);`
+      }).toArray(doneTwo);```
 
 
 Vervolgens heb ik er voor gekozen om een nieuwe array aan te maken, die gevuld wordt met alle gebruikers die dezelfde antwoorden gegeven hebben: 
-`data.matches = [];
+```data.matches = [];
           for (let i = 0; i < useData.length; i++) {
             if (data.user.answerOne == useData[i].answerOne && data.user.answerTwo == useData[i].answerTwo &&
               data.user.answerThree == useData[i].answerThree) {
               data.matches.push(useData[i])
               console.log(`${useData[i].user} is toegevoegd aan matches`)
             }
-          }`
+          }```
 
 Op deze manier kan ik de data.matches weer gebruiken in mijn template engine, waar alle matches van de gebruiker getoond worden.
 
