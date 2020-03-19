@@ -41,4 +41,7 @@
 
 ![Imgur](https://i.imgur.com/A70usq8.png)
 
+### styleguide voor de app
+![Imgur](https://i.imgur.com/8tZYb1n.png)
+
 
