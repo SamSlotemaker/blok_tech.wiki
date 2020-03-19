@@ -4,13 +4,17 @@ Ik begin met het bouwen van de statische HTML/CSS, zonder gebruik te maken van e
 
 ## backend begin (het pushen van het antwoord naar een object) 
 De user kan de vraag nu invullen en wanneer er op de knop gedrukt wordt, pusht javascript de value naar een object.
- ### uitdaging 1: De gebruiker wordt nu verplicht om javascript te gebruiken, omdat er via javascript een variabele dient te veranderen doormiddel van click events. 
- ### uitdaging 2: De server kan niet bij de variable komen uit mijn script bestand, omdat de server de DOM elementen niet herkent. 
+ ### uitdaging 1: 
+De gebruiker wordt nu verplicht om javascript te gebruiken, omdat er via javascript een variabele dient te veranderen doormiddel van click events. 
+ ### uitdaging 2: 
+De server kan niet bij de variable komen uit mijn script bestand, omdat de server de DOM elementen niet herkent. 
 
-### Oplossing uitdaging 2: Ik heb een oplossing bedacht om de variable naar de server te sturen, doormiddel van een hidden input, die ingevuld wordt wanneer de gebruiker op een foto klikt. Idee van [https://stackoverflow.com/questions/4855430/how-can-i-send-a-variable-to-a-form-using-this-javascript-function](https://stackoverflow.com/questions/4855430/how-can-i-send-a-variable-to-a-form-using-this-javascript-function).
+### Oplossing uitdaging 2: 
+Ik heb een oplossing bedacht om de variable naar de server te sturen, doormiddel van een hidden input, die ingevuld wordt wanneer de gebruiker op een foto klikt. Idee van [https://stackoverflow.com/questions/4855430/how-can-i-send-a-variable-to-a-form-using-this-javascript-function](https://stackoverflow.com/questions/4855430/how-can-i-send-a-variable-to-a-form-using-this-javascript-function).
 Dit lost echter niet het probleem op van een javascript loze browser. 
 
-### Oplossing uitdaging 1: Hoewel bovenstaande oplossing een van mijn problemen oploste, wat dit geen geldige oplossing voor mijn concept, omdat dit niet samen ging met de javascript loze browser. Omdat het kiezen tussen foto's eigenlijk een radiobutton concept is, met een foto als knop, ben ik gaan zoeken naar hoe ik foto's kan gebruiken als radiobuttons. Het antwoord hierop heb ik gevonden op [https://stackoverflow.com/questions/17541614/use-images-instead-of-radio-buttons](https://stackoverflow.com/questions/17541614/use-images-instead-of-radio-buttons). 
+### Oplossing uitdaging 1: 
+Hoewel bovenstaande oplossing een van mijn problemen oploste, wat dit geen geldige oplossing voor mijn concept, omdat dit niet samen ging met de javascript loze browser. Omdat het kiezen tussen foto's eigenlijk een radiobutton concept is, met een foto als knop, ben ik gaan zoeken naar hoe ik foto's kan gebruiken als radiobuttons. Het antwoord hierop heb ik gevonden op [https://stackoverflow.com/questions/17541614/use-images-instead-of-radio-buttons](https://stackoverflow.com/questions/17541614/use-images-instead-of-radio-buttons). 
 De oplossing is het simpelweg verbergen van de radiobuttons, en de images in een label op te nemen samen met de radiobutton. De radiobuttons zijn ontzichtbaar, maar zijn in de html wel beschikbaar. Hierdoor wordt de ontzichtbare radiobutton geselecteerd bij het klikken op een label (de image). Hierdoor kan de value van de radiobutton met een post request naar de server gestuurd worden en is er dus geen javascript meer nodig. Via een css filter heb ik de afbeelden kunnen aanpassen op de active radio's zodat de gebruiker nog feedback ontvangt. 
 
 ## Geen verschillende routes
