@@ -29,7 +29,9 @@ Dit omdat de app zo al een sfeer krijgt die gebruikers associëren met liefde. I
 
 ## UITEINDELIJKE ONTWERP
 ![Imgur](https://i.imgur.com/J69qZAx.png)
+
 ![Imgur](https://i.imgur.com/R6fBbmG.png)
+
 De app veranderd van een horizontale layout op groot scherm, naar een verticale layout op klein scherm.
 Ik heb voor 2 navigatie mogelijkheden gekozen, zodat dit overzichtelijk blijft. Je hebt voor mijn concept ook niet meer opties nodig, alle navigatie is nu direct in beeld zonder een verstopt menu.
   
