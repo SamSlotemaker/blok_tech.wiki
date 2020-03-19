@@ -25,3 +25,26 @@ Allereerst ben ik gaan proberen of ik de pagina simpelweg opnieuw kon renderen, 
 
 Ik heb hulp gevraagd aan een ouderejaars student, Loc Nguyen, en hij vertelde me dat hij een zelfde situatie had in zijn inloggen/registreren in zijn project. Hij raadde me aan om te kijken naar progressive forms. Ik ben uitgekomen op
 [https://www.w3schools.com/howto/howto_js_form_steps.asp](https://www.w3schools.com/howto/howto_js_form_steps.asp), een manier om een formulier helemaal beschikbaar te maken in de html, en doormiddel van javascript en css steeds een andere stap te tonen. Ik mijn html heb ik nu dus de drie vragen staan, waarbij javascript steeds 1 van de vragen laat zien. Op deze manier is het toegankelijk zonder scripts, en gebruiksvriendelijk wanneer javascript beschikbaar is. 
+
+## Gebruikers matchen
+Om gebruikers te matchen, wil ik gaan checken of de antwoorden van een gebruiker allemaal gelijk zijn aan die van een andere gebruiker. Hierdoor heb ik eerst een lijst nodig van andere gebruikers. Dit heb ik gedaan door simpelweg alle gebruikers te selecteren, die niet gelijk zijn aan de huidige gebruiker. 
+`   collection.find({
+        user: {
+          $ne: req.session.user
+        }  
+      }).toArray(doneTwo);`
+
+
+Vervolgens heb ik er voor gekozen om een nieuwe array aan te maken, die gevuld wordt met alle gebruikers die dezelfde antwoorden gegeven hebben: 
+`data.matches = [];
+          for (let i = 0; i < useData.length; i++) {
+            if (data.user.answerOne == useData[i].answerOne && data.user.answerTwo == useData[i].answerTwo &&
+              data.user.answerThree == useData[i].answerThree) {
+              data.matches.push(useData[i])
+              console.log(`${useData[i].user} is toegevoegd aan matches`)
+            }
+          }`
+
+Op deze manier kan ik de data.matches weer gebruiken in mijn template engine, waar alle matches van de gebruiker getoond worden.
+
+Om de gebruiker een stukje extra feedback te geven, heb ik er ook voor gekozen om de zelf gegeven antwoorden in de vorm van foto's te tonen boven de matches. 
