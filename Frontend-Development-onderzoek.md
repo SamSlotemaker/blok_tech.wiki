@@ -1,4 +1,4 @@
-## higher order functions
+## Higher order functions
 
 
 Higher-order functions are functions that take other functions as arguments or return functions as their results. One of the great advantages of using higher order functions when we can is composition.
@@ -12,9 +12,47 @@ In onze server en scripts maken we constant gebruik van higher order functions i
 van: https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
 
 
-## looping
+## Looping
 Looping is an easy way to do something multiple times. 
 
 De drie belangrijkste loops die wij tegenkomen zijn de for- de while-, en de do-while loop. Een loop wordt doorlopen wanneer een gegeven conditie waar is. Wanneer we de exacte nummers van deze conditie weten, kunnen we een for loop gebruiken. Wanneer je wilt loopen totdat de conditie niet meer voldoet, gebruik je een while loop. Het verschil tussen een while en een do-while loop, is dat de actie altijd 1 keer uitgevoerd wordt bij een do-while, voordat de conditie gecheckt wordt. Een do-while runt dus altijd minimaal 1 keer. 
 
 van: https://www.dofactory.com/tutorial/javascript-loops
+
+## Closure
+
+een 'closure' is een combinatie van een functie die gebundeld is met zijn omgeving. Een closure geeft je toegang tot de scope van een omringende functie.  
+Neem het voorbeeld:
+```
+function makeAdder(x) {
+  return function(y) {
+    return x + y;
+  };
+}
+
+var add5 = makeAdder(5);
+var add10 = makeAdder(10);
+
+console.log(add5(2));  // 7
+console.log(add10(2)); // 12
+```
+De eerste functie krijgt het argument x mee, en returned een nieuwe functie.
+De functie die gereturned wordt, krijgt het argument Y, en returned vervolgens de waarde van x+y, waarbij x het getal is dat de eerste keer is meegegeven.
+
+add5 en add10 zijn in dit geval closures, ze hebben dezelfde function body, maar slaan andere omgevingen op. In add5, x=5, en in add10, x=10.
+
+Closures zijn handig wanneer je data wilt associëren met een functie die de data gebruikt. 
+
+van: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+
+## Hoisting
+
+Functies en variabelen zijn hoisted (letterlijk: "getakeld" of "omhoog gehesen") in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
+
+Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan geclareerd worden nadat ze al is gebruikt.
+
+van: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+
+## Prototyping
+
+van: https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
