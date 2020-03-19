@@ -50,3 +50,9 @@ Vervolgens heb ik er voor gekozen om een nieuwe array aan te maken, die gevuld w
 Op deze manier kan ik de data.matches weer gebruiken in mijn template engine, waar alle matches van de gebruiker getoond worden.
 
 Om de gebruiker een stukje extra feedback te geven, heb ik er ook voor gekozen om de zelf gegeven antwoorden in de vorm van foto's te tonen boven de matches. 
+
+## Geen random foto's
+Allereerst had ik een module geschreven die een aantal random getallen en random url's verkreeg naar afbeeldingen. Later heb ik er voor gekozen om deze module niet meer te gebruiken, omdat dit later problemen op zou leveren met het matchen. Wanneer een vraag altijd random is, zal de server constant moeten bijhouden welke antwoord op welke exacte foto combinatie gegeven is. Ik heb er dus voor gekozen om de vragen nu voor iedere gebruiker het zelfde te maken. 
+
+## Beschikbaar zonder css
+Op het moment is de site nog niet erg overzichtelijk zonder css. Op mobiel zijn de foto's enorm groot, waardoor deze praktisch niet bruikbaar is. Ik heb er voor nu voor gekozen om de afbeeldingen om 100% width te zetten in de html, zodat deze nooit groter worden dan het element waar zij op dat moment in zitten. Voor de toekomst denk ik dat het slim is om een image srcset te gebruiken. Deze srcset is in staat om een ander formaat afbeelding te renderen wanneer de schermgrootte dit nodig heeft. van [https://www.woutervanderzee.nl/webdesign/srcset-sizes/](https://www.woutervanderzee.nl/webdesign/srcset-sizes/)
