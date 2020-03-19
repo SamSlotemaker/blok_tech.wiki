@@ -32,7 +32,8 @@ Om gebruikers te matchen, wil ik gaan checken of de antwoorden van een gebruiker
         user: {
           $ne: req.session.user
         }  
-      }).toArray(doneTwo);```
+      }).toArray(doneTwo);
+```
 
 
 Vervolgens heb ik er voor gekozen om een nieuwe array aan te maken, die gevuld wordt met alle gebruikers die dezelfde antwoorden gegeven hebben: 
@@ -43,7 +44,8 @@ Vervolgens heb ik er voor gekozen om een nieuwe array aan te maken, die gevuld w
               data.matches.push(useData[i])
               console.log(`${useData[i].user} is toegevoegd aan matches`)
             }
-          }```
+          }
+```
 
 Op deze manier kan ik de data.matches weer gebruiken in mijn template engine, waar alle matches van de gebruiker getoond worden.
 
