@@ -34,4 +34,5 @@
 * Rate profiles
 * Minigames
 
+## ontwerpen en patterns van datingapps
 ![Imgur](https://i.imgur.com/GpK2dqP.png)
