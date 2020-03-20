@@ -2,42 +2,65 @@
 Github is een online platform, dat gebouwd is rond het git-versiebeheer systeem. Gebruikers kunnen via github hun code delen en hier samen of alleen aan werken.
 
 ## Git
-om een aan te geven op welke username je werkt, kun je
+1. om een aan te geven op welke username je werkt, kun je
+```
 git config --global user.name "name" en user.email "email" gebruiken.
+```
 
-Om van een project een git repository te maken gebruik je:
+2. Om van een project een git repository te maken gebruik je:
+```
 git init
+```
 
-Om een repository naar jouw computer te halen gebruik je:
+3. Om een repository naar jouw computer te halen gebruik je:
+```
 git clone [url]
+```
 
-Om te zien welke bestanden er gewijzigd zijn, gebruik je: 
+4. Om te zien welke bestanden er gewijzigd zijn, gebruik je: 
+```
 git status
+```
 
-Check de commit history:
+5. Check de commit history:
+```
 git log
+```
 
-Bestanden toevoegen:
+6. Bestanden toevoegen:
+```
 git add [file]
 git add . (voegt alle gewijzigde bestanden toe)
-
-Een commit plaatsen:
+```
+7. Een commit plaatsen:
+```
 git commit -m "commit message" 
+```
 
-Een branch toevoegen: 
+8. Een branch toevoegen: 
+```
 git branch [branch-name]
+```
 
-Aangeven naar welke git URL je linkt:
+9. Aangeven naar welke git URL je linkt:
+```
 git remote add [alias] [url]
+```
 
-Check veranderingen in de repository:
+10. Check veranderingen in de repository:
+```
 git fetch
+```
 
-Check en merge veranderingen:
+11. Check en merge veranderingen:
+```
 git pull
+```
 
-De lokale commits pushen naar de geselecteerd repository branch:
+12. De lokale commits pushen naar de geselecteerd repository branch:
+```
 git push
+```
 
 ## .gitignore
 Gitignore is een bestand waarin de gebruik aangeeft welke bestanden niet meegepusht mogen worden naar de repository.
