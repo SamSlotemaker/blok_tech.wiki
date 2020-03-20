@@ -1,5 +1,10 @@
-## Higher order functions
+## Progressive enhancement
 
+Progressive enhancement is het bouwen van een solide basis van de applicatie, die de gebruiker instaat maakt een applicatie vlekkeloos te gebruiken. Wanneer dit staat, is progressive enhancement de techniek om steeds verder te bouwen wanneer een gebruiker bepaalde technieken aan kan. Je begint bijvoorbeeld met een applicatie die 100% werkt met html. Wanneer een browser css aan kan, kun je de applicatie gebruiksvriendelijker maken door deze te stijlen. Mocht de browser ook nog javascript kunnen handelen, kun je de gebruikservaring verbeteren door extra features toevoegen die het voor de gebruiker leuker of makkelijker maken.
+
+van: https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+
+## Higher order functions
 
 Higher-order functions are functions that take other functions as arguments or return functions as their results. One of the great advantages of using higher order functions when we can is composition.
 
