@@ -20,6 +20,8 @@ var grades = [
 ]
 ``
 
+Hier kun je dan het volgende mee doen:
+
 ``
 let isBoy = student => student.sex === 'M'
 
@@ -29,6 +31,7 @@ let getBoys = grades => (
 
 let boysAverage = average(getBoys(grades)) 
 ``
+
 Er wordt hier steeds gebruik gemaakt van een functie met een klein stukje logica die 1 taak heeft, en samen werkt met andere functies. Het is bij composition wel enorm belangrijk dat de input en outputs van de functies met elkaar matchen. 
 
 In onze server en scripts maken we constant gebruik van higher order functions in de vorm van callbacks. 
