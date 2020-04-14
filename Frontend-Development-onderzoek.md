@@ -19,6 +19,7 @@ var grades = [
     {name: 'Sarah', grade: 12, sex: 'F'}
 ]
 ``
+
 ``
 let isBoy = student => student.sex === 'M'
 
