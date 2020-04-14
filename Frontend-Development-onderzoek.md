@@ -68,8 +68,21 @@ van: https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
 ## Looping
 Looping is an easy way to do something multiple times. 
 
-De drie belangrijkste loops die wij tegenkomen zijn de for- de while-, en de do-while loop. Een loop wordt doorlopen wanneer een gegeven conditie waar is. Wanneer we de exacte nummers van deze conditie weten, kunnen we een for loop gebruiken. Wanneer je wilt loop
-en totdat de conditie niet meer voldoet, gebruik je een while loop. Het verschil tussen een while en een do-while loop, is dat de actie altijd 1 keer uitgevoerd wordt bij een do-while, voordat de conditie gecheckt wordt. Een do-while runt dus altijd minimaal 1 keer. 
+De drie belangrijkste loops die wij tegenkomen zijn de for- de while-, en de do-while loop. Een loop wordt doorlopen wanneer een gegeven conditie waar is. Wanneer we de exacte nummers van deze conditie weten, kunnen we een for loop gebruiken. Wanneer je wilt loopen totdat de conditie niet meer voldoet, gebruik je een while loop. Het verschil tussen een while en een do-while loop, is dat de actie altijd 1 keer uitgevoerd wordt bij een do-while, voordat de conditie gecheckt wordt. Een do-while runt dus altijd minimaal 1 keer. 
+
+Een stukje code van een for loop die ik geschreven heb om een rubiks kubus te roteren, toont aan hoe krachtig loops kunnen zijn, als er meerdere lagen zijn:
+
+```
+	// rotate top layer, rotateX wordt aangeroepen tijdens het tekenen.
+	function rotateMid() {
+		for (let i = 0; i < dimension; i++) {
+			for (let j = 0; j < dimension; j++) {
+					rubiks[1][i][j].degX += 10;
+			}
+		}
+	}
+```
+de loop zal nu eerst 3 keer over j loopen, bij i=0, vervolgens loop je opnieuw 3 keer over j bij i=1, en zo voorts. Je kunt de loop zo ingewikkeld maken als nodig.
 
 Een andere form van de for loopt, zijn de for..in en for..of. het verschil tussen beide is dat een for..in de property names returned, en een for..of loop de property values: 
 
@@ -86,7 +99,7 @@ for (let i of arr) {
 }
 ```
 
-een voorbeeld van een for loop in mijn code is: 
+een voorbeeld van een for loop in mijn project tech code is: 
 
 ```
 function fillImages() {
