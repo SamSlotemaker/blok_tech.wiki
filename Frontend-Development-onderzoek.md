@@ -2,6 +2,8 @@
 
 Progressive enhancement is het bouwen van een solide basis van de applicatie, die de gebruiker instaat maakt een applicatie vlekkeloos te gebruiken. Wanneer dit staat, is progressive enhancement de techniek om steeds verder te bouwen wanneer een gebruiker bepaalde technieken aan kan. Je begint bijvoorbeeld met een applicatie die 100% werkt met html. Wanneer een browser css aan kan, kun je de applicatie gebruiksvriendelijker maken door deze te stijlen. Mocht de browser ook nog javascript kunnen handelen, kun je de gebruikservaring verbeteren door extra features toevoegen die het voor de gebruiker leuker of makkelijker maken.
 
+Mijn volledige uitwerking van de feature doormiddel van progressive enhancement kun je vinden onder [4. Progressive enhancement](https://github.com/SamSlotemaker/blok_tech/wiki/4.-Progressive-enhancement)
+
 van: https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
 ## Higher order functions
@@ -66,9 +68,39 @@ van: https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
 ## Looping
 Looping is an easy way to do something multiple times. 
 
-De drie belangrijkste loops die wij tegenkomen zijn de for- de while-, en de do-while loop. Een loop wordt doorlopen wanneer een gegeven conditie waar is. Wanneer we de exacte nummers van deze conditie weten, kunnen we een for loop gebruiken. Wanneer je wilt loopen totdat de conditie niet meer voldoet, gebruik je een while loop. Het verschil tussen een while en een do-while loop, is dat de actie altijd 1 keer uitgevoerd wordt bij een do-while, voordat de conditie gecheckt wordt. Een do-while runt dus altijd minimaal 1 keer. 
+De drie belangrijkste loops die wij tegenkomen zijn de for- de while-, en de do-while loop. Een loop wordt doorlopen wanneer een gegeven conditie waar is. Wanneer we de exacte nummers van deze conditie weten, kunnen we een for loop gebruiken. Wanneer je wilt loop
+en totdat de conditie niet meer voldoet, gebruik je een while loop. Het verschil tussen een while en een do-while loop, is dat de actie altijd 1 keer uitgevoerd wordt bij een do-while, voordat de conditie gecheckt wordt. Een do-while runt dus altijd minimaal 1 keer. 
+
+Een andere form van de for loopt, zijn de for..in en for..of. het verschil tussen beide is dat een for..in de property names returned, en een for..of loop de property values: 
+
+```
+const arr = [3, 5, 7];
+arr.foo = 'hello';
+
+for (let i in arr) {
+   console.log(i); // logs "0", "1", "2", "foo"
+}
+
+for (let i of arr) {
+   console.log(i); // logs 3, 5, 7
+}
+```
+
+een voorbeeld van een for loop in mijn code is: 
+
+```
+function fillImages() {
+  for (let i = 0; i < images.length; i++) {
+    let index = "imageUrl" + (i + 1);
+    data[index] = images[i];
+  }
+}
+```
+
+Waar ik het data object vul met foto url's, die de server vervolgens kan renderen. 
 
 van: https://www.dofactory.com/tutorial/javascript-loops
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
 
 ## Closure
 
