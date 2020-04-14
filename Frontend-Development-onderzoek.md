@@ -45,6 +45,7 @@ function findMatch(req, res, next) {
       })
 }
 ``
+
 .get is in dit geval een functie, die als callback de functie findMatch meekrijgt. 
 
 Dit is nog beter te zien wanneer je deze gebruikt als anonymous functie in het argument:
