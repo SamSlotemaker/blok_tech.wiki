@@ -13,12 +13,12 @@ We can create smaller functions that only take care of one piece of logic. Then,
 This technique reduces bugs and makes our code easier to read and understand.
 Een voorbeeld van composition is een stukje code van dev.to, waarin er gebruikt gemaakt wordt van de volgende array:
 
-``
+```
 var grades = [
     {name: 'John', grade: 8, sex: 'M'},
     {name: 'Sarah', grade: 12, sex: 'F'}
 ]
-``
+```
 
 Hier kun je dan het volgende mee doen:
 
@@ -36,7 +36,7 @@ Er wordt hier steeds gebruik gemaakt van een functie met een klein stukje logica
 
 In onze server en scripts maken we constant gebruik van higher order functions in de vorm van callbacks. 
 
-``
+```
 .get('/find-match', findMatch)
 
 function findMatch(req, res, next) {
@@ -44,20 +44,20 @@ function findMatch(req, res, next) {
         data
       })
 }
-``
+```
 
 .get is in dit geval een functie, die als callback de functie findMatch meekrijgt. 
 
 Dit is nog beter te zien wanneer je deze gebruikt als anonymous functie in het argument:
 
-``
+```
 .get('/find-match', (req, res, next) => {
      res.render('find-match.ejs', {
         data
       })
 } )
 
-``
+```
 
 functies als map, en sort, op arrays, zijn ook voorbeelden van higher order functions. 
 van: https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
