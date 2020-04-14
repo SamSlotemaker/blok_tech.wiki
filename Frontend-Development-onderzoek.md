@@ -73,7 +73,7 @@ De drie belangrijkste loops die wij tegenkomen zijn de for- de while-, en de do-
 Een stukje code van een for loop die ik geschreven heb om een rubiks kubus te roteren, toont aan hoe krachtig loops kunnen zijn, als er meerdere lagen zijn:
 
 ```
-	// rotate top layer, rotateX wordt aangeroepen tijdens het tekenen.
+	// rotate top layer, rotateX wordt aangeroepen tijdens het tekenen met degX als hoek.
 	function rotateMid() {
 		for (let i = 0; i < dimension; i++) {
 			for (let j = 0; j < dimension; j++) {
