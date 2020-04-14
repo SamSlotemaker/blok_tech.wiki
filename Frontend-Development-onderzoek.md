@@ -108,7 +108,7 @@ Echter, zal een niet gedeclareerde variabele niet bestaat totdat de code die dez
 
 voorbeeld: 
 
-``
+```
 function voorbeeld(){
 naam = "sam";
 }
@@ -116,9 +116,9 @@ naam = "sam";
 voorbeeld()
 
 console.log(naam) //dit zal gewoon de naam sam printen, ookal zou je verwachten dat de variabele in voorbeeld gehoist wordt en in deze scope blijft
-``
+```
 
-``
+```
 function voorbeeld(){
 var naam = "sam";
 }
@@ -126,7 +126,7 @@ var naam = "sam";
 voorbeeld()
 
 console.log(naam)/naam zal nu undefined zijn, omdat deze gedeclareerd wordt in voorbeeld, en aan de top van deze scope gehoist wordt. 
-``
+```
 
 van: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
 https://scotch.io/tutorials/understanding-hoisting-in-javascript
@@ -136,7 +136,7 @@ Wanneer een functie wordt gemaakt in javascript, voegt javascript een prototype 
 
 Gezien deze code, van medium: 
 
-``
+```
 function Human(firstName, lastName) {
 	this.firstName = firstName,
 	this.lastName = lastName,
@@ -146,7 +146,7 @@ function Human(firstName, lastName) {
 }
 var person1 = new Human("Virat", "Kohli");
 var person2 = new Human("Sachin", "Tendulkar");
-``
+```
 
 Worden er nu twee personen gemaakt, doormiddel van de constructor functie. Echter, zullen deze nu beide alle properties en methods delen. Er wordt in het geheugen dus twee keer een functie aangemaakt genaamd last fullname, die verwijst naar het parent object. Dit neemt onnodig veel ruimte in beslag op het geheugen. 
 
