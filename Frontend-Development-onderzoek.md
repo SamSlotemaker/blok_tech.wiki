@@ -54,11 +54,70 @@ van: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 
 Functies en variabelen zijn hoisted in JavaScript. Hoisting is het gedrag in JavaScript waarbij declaraties naar het begin van een scope verplaatst worden (globale scope of de scope van de huidige functie).
 
-Dit betekent dat men een functie of een variabele kan gebruiken vooraleer ze gedeclareerd is. Met andere woorden: een functie of een variabele kan gedeclareerd worden nadat ze al is gebruikt.
+Dit betekent dat men een functie of een variabele kan gebruiken voordat deze gedeclareerd is. Met andere woorden: een functie of een variabele kan gedeclareerd worden nadat ze al is gebruikt.
+
+Variabele declaraties worden daarnaast verwerkt voordat er code uitgevoerd wordt. 
+
+Echter, zal een niet gedeclareerde variabele niet bestaat totdat de code die deze assignt wordt uitgevoerd. Wanneer je deze vervolgens een waarde geeft, wordt hiervan een globale variabele gemaakt. Dit betekent, dat alle niet gedeclareerde variabelen, globaal zijn.
+
+voorbeeld: 
+
+``
+function voorbeeld(){
+naam = "sam";
+}
+
+voorbeeld()
+
+console.log(naam) //dit zal gewoon de naam sam printen, ookal zou je verwachten dat de variabele in voorbeeld gehoist wordt en in deze scope blijft
+``
+
+``
+function voorbeeld(){
+var naam = "sam";
+}
+
+voorbeeld()
+
+console.log(naam)/naam zal nu undefined zijn, omdat deze gedeclareerd wordt in voorbeeld, en aan de top van deze scope gehoist wordt. 
+``
 
 van: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+https://scotch.io/tutorials/understanding-hoisting-in-javascript
 
 ## Prototyping
-Wanneer een functie wordt gemaakt in javascript, voegt javascript een prototype object toe. Je kunt deze raadplegen met FunctionNaam.prototype. Je kunt zelf properties en methods toevoegen aan prototype, omdat dit een object is. Ieder object dat vervolgens gecreerd worden doormiddel van de constructor functie, zullen deze properties en methods delen. 
+Wanneer een functie wordt gemaakt in javascript, voegt javascript een prototype object toe. Je kunt deze raadplegen met FunctionNaam.prototype. Je kunt zelf properties en methods toevoegen aan prototype, omdat dit een object is. Ieder object dat vervolgens gecreëerd worden door middel van de constructor functie, zullen deze properties en methods delen. 
+
+Gezien deze code, van medium: 
+
+``
+function Human(firstName, lastName) {
+	this.firstName = firstName,
+	this.lastName = lastName,
+	this.fullName = function() {
+		return this.firstName + " " + this.lastName;
+	}
+}
+var person1 = new Human("Virat", "Kohli");
+var person2 = new Human("Sachin", "Tendulkar");
+``
+
+Worden er nu twee personen gemaakt, doormiddel van de constructor functie. Echter, zullen deze nu beide alle properties en methods delen. Er wordt in het geheugen dus twee keer een functie aangemaakt genaamd last fullname, die verwijst naar het parent object. Dit neemt onnodig veel ruimte in beslag op het geheugen. 
+
+Dit is op te lossen met prototypes. Een constructor functie heeft een prototype property die verwijst naar het prototype object. Dit object heeft vervolgens weer een constructor property die verwijst naar de constructor functie. 
+Willen we het prototype property raadplegen van de Human constructor functie, doen we dit met Human.prototype.
+
+Zou je het prototype property van person1 en human vergelijken, zul je zien dat deze naar exact dezelfde locatie wijzen. Dit geldt ook voor person2 en human, of person1 en person2. 
+
+Dit betekent dat we properties en methods toe kunnen voegen aan dit prototype object, en dat deze gedeeld zullen worden tussen alle objecten die gemaakt zijn met dezelfde constructor functie. 
+
+Wanneer je een prototype wil raadplegen met bijvoorbeeld human.name, checkt javascript of het property bestaat in het object. Als dit niet het geval is, dus wanneer deze zich in het prototype object bevindt, zal javascript door blijven zoeken totdat er geen prototype object meer over is. Hierna zal de output undefined zijn. 
+
+Stel, human heeft een prototype property waar naam = "sam". 
+dan zal person1.name, sam loggen.
+Zou je nu: person1.name = "Niet meer Sam" definieren, dan zal person.name geen Sam meer loggen, omdat Javascript eerst binnen de object properties zal zoeken. 
+person2.name zal wel gewoon nog steeds sam loggen. 
+
+
 
 van: https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
