@@ -115,6 +115,54 @@ Waar ik het data object vul met foto url's, die de server vervolgens kan rendere
 van: https://www.dofactory.com/tutorial/javascript-loops
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
 
+## Javascript scope
+Een scope in javascript is de omgeving waarin een variabele leeft, en waarin deze te raadplegen is.
+
+Er zijn twee soorten scopes in javascript:
+### global scope
+Global scope is waar je je bevindt wanneer je een programma begint te schrjiven. Een variabele die zich niet in een functie bevindt, zal zich in de global scope begeven. Deze variabele is vervolgens overal in het programma bereikbaar.
+### local scope
+Een local scope, of function scope, is de omgeving binnen een function. Een variabele die hierin gemaakt wordt zal alleen binnen deze functie leven. Dit zal ook betekenen dat 2 variabelen dezelfde naam kunnen hebben, wanneer deze in een andere functie leven. 
+Bijvoorbeeld:
+```
+Function eerste() {
+Let test  = 1;
+Console.log(test)
+}
+
+Function tweede(){
+Let test = 2;
+Console.log(test)
+}
+
+Console.log(test)
+```
+
+De variabele test zal in de eerste functie gewoon 1 loggen, en in de tweede functie gewoon twee loggen. 
+
+De laatste console.log zal echter een foutmelding geven, omdat deze variabele niet bestaat in de global scope. Dit zou opgelost kunnen worden door de variabele buiten de functies te raadplegen, en te veranderen binnen een functie. Het is echter bad practise om variabelen uit de global scope aan te passen binnen functies, een beter idee is om een nieuwe variabele te maken en deze te returnen. 
+In ES6, is var vervangen door let en const. Let en const zijn keywords die het gebruik binnen local scopes supporten. 
+Een goed voorbeeld hiervan, van codeburst, is: 
+```
+for(let i=0;i<10;i++){
+console.log(i); //i is visible thus is logged in the console as 0,1,2,....,9
+}
+console.log(i); //throws an error as "i is not defined" because i is not visible
+```
+
+```
+for(var i=0; i<10; i++){
+console.log(i); //i is visible thus is logged in the console as 0,1,2,....,9
+}
+console.log(i); //i is visible here too. thus is logged as 10.
+```
+
+Variabelen kunnen wel altijd van buiten naar binnen gebruikt worden, maar niet andersom. 
+
+https://www.w3schools.com/js/js_scope.asp
+https://scotch.io/tutorials/understanding-scope-in-javascript
+https://codeburst.io/difference-between-let-and-var-in-javascript-537410b2d707
+
 ## Closure
 
 een 'closure' is een combinatie van een functie die gebundeld is met zijn omgeving. Een closure geeft je toegang tot de scope van een omringende functie.  
