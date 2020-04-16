@@ -115,7 +115,7 @@ function fillImages() {
 
 Waar ik het data object vul met foto url's, die de server vervolgens kan renderen. 
 
-dofactory. JavaScript Loops. (z.j.) Geraadpleegd op 13 februari 2020, van https://www.dofactory.com/tutorial/javascript-loops
+Dofactory. JavaScript Loops. (z.j.) Geraadpleegd op 13 februari 2020, van https://www.dofactory.com/tutorial/javascript-loops
 
 MDN Contributers. Loops and iteration. (2020). geraadpleegd op 14 april 2020, van
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
