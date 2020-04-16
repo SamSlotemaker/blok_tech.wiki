@@ -4,7 +4,8 @@ Progressive enhancement is het bouwen van een solide basis van de applicatie, di
 
 Mijn volledige uitwerking van de feature doormiddel van progressive enhancement kun je vinden onder [4. Progressive enhancement](https://github.com/SamSlotemaker/blok_tech/wiki/4.-Progressive-enhancement)
 
-van: https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
+Dwyer, S. Progressive Enhancement: What It Is, And How To Use It? (2009). Geraadpleegd op 13 februari 2020
+van https://www.smashingmagazine.com/2009/04/progressive-enhancement-what-it-is-and-how-to-use-it/
 
 ## Higher order functions
 
@@ -62,7 +63,9 @@ Dit is nog beter te zien wanneer je deze gebruikt als anonymous functie in het a
 ```
 
 functies als map, en sort, op arrays, zijn ook voorbeelden van higher order functions. 
-van: https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
+
+Cosset, D. Higher-order functions in Javascript. (2019). geraadpleegd op 13 februari 2020, van 
+https://dev.to/damcosset/higher-order-functions-in-javascript-4j8b
 
 
 ## Looping
@@ -112,7 +115,8 @@ function fillImages() {
 
 Waar ik het data object vul met foto url's, die de server vervolgens kan renderen. 
 
-van: https://www.dofactory.com/tutorial/javascript-loops
+dofactory. JavaScript Loops. (z.j.) Geraadpleegd op 13 februari 2020, van https://www.dofactory.com/tutorial/javascript-loops
+MDN Contributers. Loops and iteration. (2020). geraadpleegd op 14 april 2020, van
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
 
 ## Javascript scope
@@ -159,8 +163,11 @@ console.log(i); //i is visible here too. thus is logged as 10.
 
 Variabelen kunnen wel altijd van buiten naar binnen gebruikt worden, maar niet andersom. 
 
-https://www.w3schools.com/js/js_scope.asp
-https://scotch.io/tutorials/understanding-scope-in-javascript
+Ahmed, H. Understanding Scope in JavaScript. (2017). Geraadpleegd op 13 april 2020, van
+ttps://scotch.io/tutorials/understanding-scope-in-javascript
+
+
+Bhanushali, K. Difference between let and var in Javascript. (2018). Geraadpleegd op 13 april 2020, van
 https://codeburst.io/difference-between-let-and-var-in-javascript-537410b2d707
 
 ## Closure
@@ -187,7 +194,8 @@ add5 en add10 zijn in dit geval closures, ze hebben dezelfde function body, maar
 
 Closures zijn handig wanneer je data wilt associëren met een functie die de data gebruikt. 
 
-van: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
+MDN Contributers. Closures. (2020). Geraadpleegd op 4 april 2020, van
+https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures
 
 ## Hoisting
 
@@ -221,7 +229,9 @@ voorbeeld()
 console.log(naam)/naam zal nu undefined zijn, omdat deze gedeclareerd wordt in voorbeeld, en aan de top van deze scope gehoist wordt. 
 ```
 
-van: https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+MDN Contributers. Hoisting. (2019) Geraadpleegd op 4 april 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+
+Wakio, M. Understanding Hoisting in JavaScript. (2017). Geraadpleegd op 4 april 2020, van
 https://scotch.io/tutorials/understanding-hoisting-in-javascript
 
 ## Prototyping
@@ -258,5 +268,5 @@ Zou je nu: person1.name = "Niet meer Sam" definieren, dan zal person.name geen S
 person2.name zal wel gewoon nog steeds sam loggen. 
 
 
-
-van: https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
+Mishra, R. Prototypes in JavaScript. (2017). Geraadpleegd op 4 april 2020, van
+https://medium.com/better-programming/prototypes-in-javascript-5bba2990e04b
