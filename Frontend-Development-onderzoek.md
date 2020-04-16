@@ -116,6 +116,7 @@ function fillImages() {
 Waar ik het data object vul met foto url's, die de server vervolgens kan renderen. 
 
 dofactory. JavaScript Loops. (z.j.) Geraadpleegd op 13 februari 2020, van https://www.dofactory.com/tutorial/javascript-loops
+
 MDN Contributers. Loops and iteration. (2020). geraadpleegd op 14 april 2020, van
 https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Loops_and_iteration
 
@@ -164,7 +165,7 @@ console.log(i); //i is visible here too. thus is logged as 10.
 Variabelen kunnen wel altijd van buiten naar binnen gebruikt worden, maar niet andersom. 
 
 Ahmed, H. Understanding Scope in JavaScript. (2017). Geraadpleegd op 13 april 2020, van
-ttps://scotch.io/tutorials/understanding-scope-in-javascript
+https://scotch.io/tutorials/understanding-scope-in-javascript
 
 
 Bhanushali, K. Difference between let and var in Javascript. (2018). Geraadpleegd op 13 april 2020, van
